@@ -51,3 +51,10 @@ https://developers.google.com/ml-kit/android-data-disclosure
 - Ads: **لا**
 - App access (Google): كل الميزات شغالة بدون تسجيل دخول.
 - Tracking (Apple): **لا**
+
+## بعد إضافة رَمز برو (١٧ ديسمبر ٢٠٢٦)
+- صفحة جديدة `terms.html` (شروط الاستخدام + شروط الاشتراك والتجديد التلقائي). على أندرويد التطبيق بيفتحها من شاشة الاشتراك؛ على الآيفون بيفتح اتفاقية Apple القياسية (EULA).
+- `privacy.html` فيها قسم جديد رقم ٦ عن الاشتراك: الشراء عند Apple/Google، وإحنا ما بنستلم بيانات دفع، والتطبيق بيحفظ حالة الاشتراك على الجهاز بس.
+- **Apple App Privacy:** بيضل **Data Not Collected**. الشراء بيصير بـ StoreKit عند Apple وما في إشي بيوصلنا.
+- **Google Play Data safety:** حسب قراءتنا ما في تغيير، لأن الشراء بيصير عن طريق Google Play نفسه وما في سيرفر عنا بيستلم سجل المشتريات. ما لقيت نص صريح من Google عن مكتبة Play Billing لحالها، فهاي قراءة مش تأكيد.
+- App Store Connect ← صفحة التطبيق ← App Information: ممكن تحط رابط الشروط بخانة "License Agreement" إذا بدك بدل اتفاقية Apple القياسية.
